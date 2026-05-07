@@ -24,3 +24,25 @@ After clicking one of the actions, you can change action order and enable/disabl
 
 <img width="945" height="816" alt="enable_disable" src="https://github.com/user-attachments/assets/b444271a-df70-41f9-8a97-8e3b0168f41e" />
 
+## Switching actions
+
+By making you keybind switchable, you can switch between highest-priority selection and actions marked as "switchable".
+
+In the picture below, "minecraft:bow_pull" and "minecraft:food_eat" are marked as switchable and **action priority is set to default**.
+ With this setup you will be able to switch between vanilla behaviour (default action priority), pulling a bow and eating food.
+
+
+<img width="1024" height="512" alt="switchable" src="https://github.com/user-attachments/assets/f3504549-d953-4985-84c3-8419a7dd755d" />
+
+---
+
+To switch actions, you have to use one of the special keybinds - "Next use action" or "Previous use action". They are unbound by default, so you have to set them in keybinds screen.
+
+<img width="720" height="311" alt="keybindy_next_previous" src="https://github.com/user-attachments/assets/d831d81f-887d-422d-9eff-0aa4736f943c" />
+
+---
+
+You can set "Show action" to "Switch" to see which action was chosen.
+
+<img width="1024" height="512" alt="show_switchable" src="https://github.com/user-attachments/assets/662f892d-4a21-4169-a2ae-88e2d46bcf74" />
+
