@@ -2,6 +2,8 @@
 
 You can access action manager screen by pressing " ' " after entering a world, or via Mod menu.
 
+Everything is saved in two json files located in `.../config/frycmua/client/` folder.
+
 ## Selecting keybind to modify
 
 The navigation, bar shown in the picture below, lets you choose which keybind's behaviour to modify. The first one is the vanilla use key and, by default, its behaviour is unchanged. If you need more keybinds, you can always add them by pressing the "+" button.
@@ -46,3 +48,7 @@ You can set "Show action" to "Switch" to see which action was chosen.
 
 <img width="1024" height="512" alt="show_switchable" src="https://github.com/user-attachments/assets/662f892d-4a21-4169-a2ae-88e2d46bcf74" />
 
+
+## Locking actions
+
+Pressing the lock icon will lock the action. TODO
